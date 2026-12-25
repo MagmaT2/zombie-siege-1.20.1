@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "side": "minecraft:block/cut_copper",
+    "top": "minecraft:block/smoker_top",
+    "front": "minecraft:block/smoker_front"
+  }
+}

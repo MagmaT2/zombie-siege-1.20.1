@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "siege:jammer",
+    "siege:launcher",
+    "siege:tea_heater",
+    "siege:lizirium_ore",
+    "siege:deepslate_lizirium_ore"
+  ]
+}

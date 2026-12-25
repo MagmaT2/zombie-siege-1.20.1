@@ -1,0 +1,53 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#ore",
+    "ore": "minecraft:block/iron_ore"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#ore",
+          "tintindex": 0,
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#ore",
+          "tintindex": 0,
+          "cullface": "down"
+        },
+        "north": {
+          "texture": "#ore",
+          "tintindex": 0,
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#ore",
+          "tintindex": 0,
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#ore",
+          "tintindex": 0,
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#ore",
+          "tintindex": 0,
+          "cullface": "west"
+        }
+      }
+    }
+  ]
+}

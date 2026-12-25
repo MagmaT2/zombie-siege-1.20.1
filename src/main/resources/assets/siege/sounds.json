@@ -1,0 +1,6 @@
+{
+  "laser": {
+    "subtitle": "subtitles.siege.laser",
+    "sounds": [{"name": "minecraft:random/fizz", "stream": true}]
+  }
+}

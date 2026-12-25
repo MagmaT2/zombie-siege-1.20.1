@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {"item": "minecraft:iron_ingot"},
+    {"item": "minecraft:ink_sac"},
+    {"item": "minecraft:gunpowder"},
+    {"item": "minecraft:snowball"}
+  ],
+  "result": {"item": "siege:gas_grenade", "count": 2}
+}

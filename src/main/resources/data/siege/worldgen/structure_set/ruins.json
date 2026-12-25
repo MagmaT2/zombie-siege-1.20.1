@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "siege:hospital",
+      "weight": 1
+    },
+    {
+      "structure": "siege:foundry",
+      "weight": 1
+    },
+    {
+      "structure": "siege:tenement",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 24,
+    "separation": 10,
+    "salt": 76315921
+  }
+}

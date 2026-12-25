@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "siege:block/jammer"
+    },
+    "powered=true": {
+      "model": "siege:block/jammer_on"
+    }
+  }
+}

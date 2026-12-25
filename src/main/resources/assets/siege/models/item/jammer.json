@@ -1,0 +1,22 @@
+{
+  "parent": "siege:block/jammer",
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        40,
+        0
+      ],
+      "translation": [
+        0,
+        -4,
+        0
+      ],
+      "scale": [
+        0.48,
+        0.48,
+        0.48
+      ]
+    }
+  }
+}

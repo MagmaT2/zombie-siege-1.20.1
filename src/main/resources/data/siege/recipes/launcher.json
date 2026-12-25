@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "pattern": [
+    "PAP",
+    "ETE",
+    "PMP"
+  ],
+  "key": {
+    "P": {
+      "item": "mekanism:alloy_reinforced"
+    },
+    "A": {
+      "item": "mekanism:advanced_control_circuit"
+    },
+    "E": {
+      "item": "mekanism:energy_tablet"
+    },
+    "T": {
+      "item": "mekanism:advanced_energy_cube"
+    },
+    "M": {
+      "item": "mekanism:steel_casing"
+    }
+  },
+  "result": {
+    "item": "siege:launcher"
+  }
+}

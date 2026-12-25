@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "occupied=false": {
+      "model": "siege:block/launcher"
+    },
+    "occupied=true": {
+      "model": "siege:block/launcher_loaded"
+    }
+  }
+}
